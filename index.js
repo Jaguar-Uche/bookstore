@@ -10,12 +10,13 @@ app.use(express.json());
 app.use(
   cors({
     origin: [
-    "https://jaguar-uche.com",
-    "http://jaguar-uche.com",
-    "https://www.jaguar-uche.com",
-    "http://www.jaguar-uche.com",
+      "https://bookstore-frontend-six-beta.vercel.app", // <-- Added your Vercel frontend
+      "https://jaguar-uche.com",
+      "http://jaguar-uche.com",
+      "https://www.jaguar-uche.com",
+      "http://www.jaguar-uche.com",
     ],
-    methods: ['GET', 'POST','PUT', 'DELETE'],
+    methods: ['GET', 'POST', 'PUT', 'DELETE'],
     allowedHeaders: ['Content-Type'],
   })
 );
